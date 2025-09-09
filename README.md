@@ -1,0 +1,1 @@
+This is just placeholder text for what will eventually become a personal container config for VSCode in the same style as https://code.visualstudio.com/docs/devcontainers/containers#_prebuilding-dev-container-images
